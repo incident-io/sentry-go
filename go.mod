@@ -11,7 +11,7 @@ require (
 	github.com/labstack/echo/v4 v4.10.0
 	github.com/pingcap/errors v0.11.4
 	github.com/pkg/errors v0.9.1
-	github.com/sirupsen/logrus v1.9.0
+	github.com/sirupsen/logrus v1.9.1
 	github.com/stretchr/testify v1.8.2
 	github.com/urfave/negroni v1.0.0
 	github.com/valyala/fasthttp v1.40.0
